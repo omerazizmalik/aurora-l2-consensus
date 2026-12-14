@@ -1,0 +1,17 @@
+{
+  "title": "AURORA: An AI-Driven Multi-Objective Consensus Optimization Framework for Adaptive Layer-2 Blockchain Networks (simulator, RL agent and experiment code)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Code, raw results, tables and figures accompanying the AURORA paper (submitted to ACM Transactions on Autonomous and Adaptive Systems). It contains an epoch-level Layer-2 committee simulator with five consensus protocols (PoW, APoW, PoS, DPoS, PBFT); latency, gas, energy, security-risk and switching-cost models calibrated against the Geth measurements of VERAONET; a shielded Lagrangian Double DQN controller and a PPO variant; the baselines (static protocols, VERAONET threshold rules, hysteresis rules, greedy, hindsight dynamic-programming oracle); and the scripts that reproduce every table and figure. Results are simulation-only; see the README for assumptions and limitations.</p>",
+  "creators": [
+    {"name": "Aziz, Omer", "affiliation": "National University of Modern Languages, Islamabad, Pakistan", "orcid": "0000-0002-9869-5212"},
+    {"name": "Farooq, Muhammad Shoaib", "affiliation": "University of Management and Technology, Lahore, Pakistan", "orcid": "0000-0002-4095-8868"},
+    {"name": "Shaheen, Momina", "affiliation": "University of Roehampton, London, UK", "orcid": "0000-0001-9424-9787"}
+  ],
+  "keywords": ["Layer-2 blockchain", "adaptive consensus", "reinforcement learning", "constrained Markov decision process", "multi-objective optimization", "digital heritage", "Double DQN", "safe reinforcement learning"],
+  "related_identifiers": [
+    {"identifier": "10.1038/s40494-026-02366-1", "relation": "continues", "resource_type": "publication-article", "scheme": "doi"}
+  ]
+}

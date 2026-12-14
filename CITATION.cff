@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. Please also cite the AURORA article once it is published."
+title: "AURORA: An AI-Driven Multi-Objective Consensus Optimization Framework for Adaptive Layer-2 Blockchain Networks (simulator, RL agent and experiment code)"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+type: software
+authors:
+  - family-names: Aziz
+    given-names: Omer
+    affiliation: "National University of Modern Languages, Islamabad, Pakistan"
+    orcid: "https://orcid.org/0000-0002-9869-5212"
+  - family-names: Farooq
+    given-names: Muhammad Shoaib
+    affiliation: "University of Management and Technology, Lahore, Pakistan"
+    orcid: "https://orcid.org/0000-0002-4095-8868"
+  - family-names: Shaheen
+    given-names: Momina
+    affiliation: "University of Roehampton, London, UK"
+    orcid: "https://orcid.org/0000-0001-9424-9787"
+keywords:
+  - Layer-2 blockchain
+  - adaptive consensus
+  - reinforcement learning
+  - constrained Markov decision process
+  - multi-objective optimization
+  - digital heritage
+abstract: >-
+  Epoch-level Layer-2 committee simulator with five consensus protocols (PoW, APoW, PoS, DPoS, PBFT),
+  latency, gas, energy, security-risk and switching-cost models calibrated against VERAONET's Geth measurements,
+  a shielded Lagrangian Double DQN controller (AURORA), baselines (static protocols, VERAONET threshold rules,
+  hysteresis rules, greedy, hindsight oracle), and the scripts, raw results, tables and figures of the AURORA paper.
+references:
+  - type: article
+    title: "VERAONET: A virtual ecosystem for rewards and archaeological operations network"
+    authors:
+      - family-names: Aziz
+        given-names: Omer
+      - family-names: Farooq
+        given-names: Muhammad Shoaib
+      - family-names: Khelifi
+        given-names: Adel
+      - family-names: Omer
+        given-names: A.
+    journal: "npj Heritage Science"
+    volume: 14
+    start: 290
+    year: 2026
+    doi: 10.1038/s40494-026-02366-1

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+results_quick/
+figures_quick/
+.DS_Store
+.ipynb_checkpoints/
